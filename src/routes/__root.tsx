@@ -81,11 +81,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "River View Guest House Chamba | Stay Near New Bus Stand" },
+      {
+        name: "description",
+        content:
+          "Discover River View Guest House in Jansali, Chamba, Himachal Pradesh. Enjoy comfortable budget accommodation near New Bus Stand, scenic Ravi River surroundings, and convenient access to Chamba.",
+      },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "River View Guest House Chamba" },
+      {
+        property: "og:description",
+        content: "A welcoming stay near New Bus Stand, Jansali, Chamba, with the Ravi River and hills close by.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
